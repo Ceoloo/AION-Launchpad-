@@ -1,0 +1,7 @@
+{
+  "name": "AION Launchpad",
+  "description": "Mobile-first AI execution workspace to turn ideas, skills, and goals into sellable digital products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
